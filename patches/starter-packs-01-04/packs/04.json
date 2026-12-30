@@ -1,0 +1,176 @@
+{
+  "id": "04",
+  "label": "Starter Pack 04",
+  "pattern": "White snow",
+  "material": "BDU_04",
+  "palette": [
+    "f2f3ef",
+    "d6dbdb",
+    "aab3b8",
+    "727e86"
+  ],
+  "backpack": "Military_Backpack_02_04",
+  "grid": [
+    10,
+    20
+  ],
+  "contents": [
+    {
+      "item": "Wushu_Spear_Metal",
+      "w": 1,
+      "h": 16,
+      "x": 0,
+      "y": 0,
+      "rotate": true
+    },
+    {
+      "item": "Canteen",
+      "w": 2,
+      "h": 3,
+      "x": 1,
+      "y": 0,
+      "liquid": "Water",
+      "milliliters": 1500,
+      "fill": 1.0
+    },
+    {
+      "item": "MRE_Cheeseburger",
+      "w": 3,
+      "h": 4,
+      "x": 3,
+      "y": 0
+    },
+    {
+      "item": "MRE_Cheeseburger",
+      "w": 3,
+      "h": 4,
+      "x": 6,
+      "y": 0
+    },
+    {
+      "item": "Vitamins_01",
+      "w": 2,
+      "h": 3,
+      "x": 1,
+      "y": 3
+    },
+    {
+      "item": "Emergency_bandage",
+      "w": 3,
+      "h": 3,
+      "x": 3,
+      "y": 4
+    },
+    {
+      "item": "1H_Military_Survival_Knife",
+      "w": 4,
+      "h": 2,
+      "x": 6,
+      "y": 4
+    },
+    {
+      "item": "Cash",
+      "w": 2,
+      "h": 1,
+      "x": 1,
+      "y": 7,
+      "stack": 10000
+    },
+    {
+      "item": "Cash",
+      "w": 2,
+      "h": 1,
+      "x": 3,
+      "y": 7,
+      "stack": 10000
+    },
+    {
+      "item": "Cash",
+      "w": 2,
+      "h": 1,
+      "x": 5,
+      "y": 7,
+      "stack": 10000
+    },
+    {
+      "item": "Cash",
+      "w": 2,
+      "h": 1,
+      "x": 7,
+      "y": 7,
+      "stack": 10000
+    },
+    {
+      "item": "Cash",
+      "w": 2,
+      "h": 1,
+      "x": 1,
+      "y": 8,
+      "stack": 10000
+    },
+    {
+      "item": "Cash",
+      "w": 2,
+      "h": 1,
+      "x": 3,
+      "y": 8,
+      "stack": 10000
+    },
+    {
+      "item": "Cash",
+      "w": 2,
+      "h": 1,
+      "x": 5,
+      "y": 8,
+      "stack": 10000
+    },
+    {
+      "item": "Cash",
+      "w": 2,
+      "h": 1,
+      "x": 7,
+      "y": 8,
+      "stack": 10000
+    },
+    {
+      "item": "Cash",
+      "w": 2,
+      "h": 1,
+      "x": 1,
+      "y": 9,
+      "stack": 10000
+    },
+    {
+      "item": "Cash",
+      "w": 2,
+      "h": 1,
+      "x": 3,
+      "y": 9,
+      "stack": 10000
+    },
+    {
+      "item": "Tactical_Jacket_01_04",
+      "w": 4,
+      "h": 5,
+      "x": 1,
+      "y": 10,
+      "material": "BDU_04"
+    },
+    {
+      "item": "MilitaryPants_03",
+      "w": 4,
+      "h": 5,
+      "x": 5,
+      "y": 10,
+      "material": "BDU_04"
+    },
+    {
+      "item": "CombatBoots",
+      "w": 4,
+      "h": 4,
+      "x": 1,
+      "y": 15,
+      "material": "BDU_04"
+    }
+  ]
+}
