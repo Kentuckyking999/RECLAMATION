@@ -1,2 +1,0 @@
-#SpawnInventoryFullOf Military_Backpack_02_02 1 Wushu_Spear_Metal Canteen MRE_Cheeseburger MRE_Cheeseburger Vitamins_01 Emergency_bandage 1H_Military_Survival_Knife Tactical_Jacket_01_02 MilitaryPants_10 CombatBoots
-#SpawnItem Cash 10 StackCount 10000
